@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Name Formatter</title>
+</head>
+<style>
+    form{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        flex-direction: column;
+    }
+</style>
+<body>
+    <form id="nameForm">
+        <label for="name">Enter First Name</label>
+        <input type="text" name="" id="firstName" placeholder="Enter Your First Name" required>
+        <label for="lastname">Enter Last Name</label>
+        <input type="text" name="" id="lastName" placeholder="Enter Your Last Name"> <br>
+        <button>Submit</button>
+        <p id="formattedName"></p>
+    </form>
+    <script src="formatter.js"></script>
+</body>
+</html>
